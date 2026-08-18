@@ -141,11 +141,3 @@ var productId = GuidGenerator.Create(productNamespace, "product-12345");
 A custom namespace should itself be stable. Once UUIDs derived from it are persisted or exchanged with other systems, changing the namespace changes every UUID generated from the same names.
 
 Custom namespaces are useful when identifiers need to be scoped to an application, tenant, entity type, import source, or other domain-specific context.
-
-## Working with GuidGenerator
-
-The `GuidGenerator` class contains the UUID generation methods and predefined namespace identifiers.
-
-For more information, see:
-
-- [[The GuidGenerator Class]]
